@@ -1,5 +1,5 @@
-// Copyright 2026 The Brie Authors.
-// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 Arnaud Meukam. All rights reserved.
+// Proprietary license: see LICENSE in the repository root.
 
 // Package cri provides read-only observations of a local CRI v1 runtime.
 // It does not admit Pods, mutate runtime state, or establish Node readiness.

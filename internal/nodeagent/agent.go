@@ -1,5 +1,5 @@
-// Copyright 2026 The Brie Authors.
-// SPDX-License-Identifier: Apache-2.0
+// Copyright (c) 2026 Arnaud Meukam. All rights reserved.
+// Proprietary license: see LICENSE in the repository root.
 
 // Package nodeagent provides explicit host registration and a shutdown boundary.
 // It can observe CRI health but does not reconcile Pods or mutate the runtime.

@@ -79,4 +79,4 @@ checks before merging. Agent output does not replace human review.
 Report suspected vulnerabilities through [SECURITY.md](SECURITY.md), not in a
 public issue with reproduction details.
 
-Contributions are licensed under [Apache-2.0](LICENSE).
+Only the author is permitted to modify this repository; see [LICENSE](LICENSE).
